@@ -10,6 +10,7 @@
 > **Superteam Earn × CoinGecko `Long Tail` Hackathon (`AI Agents with CoinGecko Data` Track):**
 > `100%` of this standalone repository (`argus-q-solana-agent`) was built **from scratch starting December 9, 2026** (within the Dec 1 – Dec 15, 2026 hackathon window) under **Apache-2.0** specifically for the **AI Agents** lens: *"does it act reliably on its own, and are its answers grounded in data?"* Market, DEX pool, Megafilter & OHLCV data are **[Powered by CoinGecko API](https://www.coingecko.com/en/api)**.
 >
+> - **🎬 HD 1080p Demo Video (`YouTube` with English Captions):** https://youtu.be/2VdJJtQELcc
 > - **🌐 Live Autonomous Agent Command Center:** https://argus-q-solana-agent-952479300704.europe-west1.run.app
 > - **🔌 Live Streamable HTTP MCP Endpoint (`2025-06-18`):** `POST https://argus-q-solana-agent-952479300704.europe-west1.run.app/mcp` ([Server Card](https://argus-q-solana-agent-952479300704.europe-west1.run.app/mcp/server-card))
 > - **⚡ Live Solana Actions Manifest (`sRFC 31`):** https://argus-q-solana-agent-952479300704.europe-west1.run.app/actions.json
